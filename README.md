@@ -18,7 +18,6 @@ Bouncing Bumbles is a small adventure and racing kennel in Fairbanks, AK.  You'l
 * January 31
   * PG Expédition Abitibi - La Sarre, QC
   * Alternate: Beargrease 40 - Duluth, MN
-  * Alternate: Hiawatha Heritage - Engadine, MI
 * February 6
   * 100 Mile Wilderness 35 - Greenville, ME
   * Alternate: Caledonia Classic 50 - Fort St. James, BC
@@ -26,9 +25,10 @@ Bouncing Bumbles is a small adventure and racing kennel in Fairbanks, AK.  You'l
   * Midnight Run - Marquette, MI
 * February 17
   * The Pas - The Pas, MB
+  * Alternate: Yukon Odyssey - Whitehorse, YT
 * March 6
   * The Percy - Dawson, YT
-s
+
 ## Team
 <a id="team"></a>
 
