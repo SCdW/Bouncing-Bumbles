@@ -11,7 +11,7 @@ Bouncing Bumbles is a small adventure and racing kennel in Fairbanks, AK.  You'l
 <a id="plan"></a>
 
 * December 20
-  * Solstice 50 - Two Rivers, AK  
+  * Solstice 50 - Two Rivers, AK (Win 1/20)
 * January 21
   * Eagle Cap Extreme 100 - Joseph, OR
   * Alternate: Nisbet Forest Odyssey - Nisbet, SK
